@@ -55,6 +55,11 @@ type = "kml"
 source = "kml/EPKA.kml"
 root = "EPKA"
 
+[data.epkc_kml]
+type = "kml"
+source = "kml/EPKC.kml"
+root = "EPKC"
+
 [data.epki_kml]
 type = "kml"
 source = "kml/EPKI.kml"
@@ -84,6 +89,11 @@ root = "EPKR"
 type = "kml"
 source = "kml/EPKT.kml"
 root = "EPKT"
+
+[data.epkw_kml]
+type = "kml"
+source = "kml/EPKW.kml"
+root = "EPKW"
 
 [data.eplb_kml]
 type = "kml"
@@ -135,6 +145,16 @@ type = "kml"
 source = "kml/EPOD.kml"
 root = "EPOD"
 
+[data.epom_kml]
+type = "kml"
+source = "kml/EPOM.kml"
+root = "EPOM"
+
+[data.epop_kml]
+type = "kml"
+source = "kml/EPOP.kml"
+root = "EPOP"
+
 [data.eppg_kml]
 type = "kml"
 source = "kml/EPPG.kml"
@@ -170,6 +190,16 @@ type = "kml"
 source = "kml/EPRA.kml"
 root = "EPRA"
 
+[data.eprg_kml]
+type = "kml"
+source = "kml/EPRG.kml"
+root = "EPRG"
+
+[data.epru_kml]
+type = "kml"
+source = "kml/EPRU.kml"
+root = "EPRU"
+
 [data.eprz_kml]
 type = "kml"
 source = "kml/EPRZ.kml"
@@ -184,6 +214,11 @@ root = "EPSC"
 type = "kml"
 source = "kml/EPSD.kml"
 root = "EPSD"
+
+[data.epst_kml]
+type = "kml"
+source = "kml/EPST.kml"
+root = "EPST"
 
 [data.epsy_kml]
 type = "kml"
@@ -209,6 +244,11 @@ root = "EPWR"
 type = "kml"
 source = "kml/EPWS.kml"
 root = "EPWS"
+
+[data.epza_kml]
+type = "kml"
+source = "kml/EPZA.kml"
+root = "EPZA"
 
 [data.epzg_kml]
 type = "kml"
