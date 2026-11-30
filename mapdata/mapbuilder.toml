@@ -50,6 +50,16 @@ type = "kml"
 source = "kml/EPJA.kml"
 root = "EPJA"
 
+[data.epjg_kml]
+type = "kml"
+source = "kml/EPJG.kml"
+root = "EPJG"
+
+[data.epjs_kml]
+type = "kml"
+source = "kml/EPJS.kml"
+root = "EPJS"
+
 [data.epka_kml]
 type = "kml"
 source = "kml/EPKA.kml"
@@ -115,6 +125,11 @@ type = "kml"
 source = "kml/EPLS.kml"
 root = "EPLS"
 
+[data.eplu_kml]
+type = "kml"
+source = "kml/EPLU.kml"
+root = "EPLU"
+
 [data.epml_kml]
 type = "kml"
 source = "kml/EPML.kml"
@@ -124,6 +139,11 @@ root = "EPML"
 type = "kml"
 source = "kml/EPMO.kml"
 root = "EPMO"
+
+[data.epmr_kml]
+type = "kml"
+source = "kml/EPMR.kml"
+root = "EPMR"
 
 [data.epnc_kml]
 type = "kml"
@@ -214,6 +234,11 @@ root = "EPSC"
 type = "kml"
 source = "kml/EPSD.kml"
 root = "EPSD"
+
+[data.epss_kml]
+type = "kml"
+source = "kml/EPSS.kml"
+root = "EPSS"
 
 [data.epst_kml]
 type = "kml"

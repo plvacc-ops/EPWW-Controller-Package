@@ -1,0 +1,11 @@
+MAP:Stands
+AIRPORT:EPLU,EPWW
+FOLDER:Labels
+COLOR:labels-stand
+FONTSIZE:=:10
+ACTIVE:1
+
+ZOOM:500
+{% for name, geom in data.eplu_kml['StandLabels'].items() %}
+    {{- geom | to_text(name.split('#')[0]) }}
+{% endfor %}
