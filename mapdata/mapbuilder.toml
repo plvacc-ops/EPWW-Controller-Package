@@ -15,6 +15,11 @@ type = "kml"
 source = "kml/EPBK.kml"
 root = "EPBK"
 
+[data.epbo_kml]
+type = "kml"
+source = "kml/EPBO.kml"
+root = "EPBO"
+
 [data.epby_kml]
 type = "kml"
 source = "kml/EPBY.kml"
@@ -80,6 +85,11 @@ type = "kml"
 source = "kml/EPKC.kml"
 root = "EPKC"
 
+[data.epkg_kml]
+type = "kml"
+source = "kml/EPKG.kml"
+root = "EPKG"
+
 [data.epki_kml]
 type = "kml"
 source = "kml/EPKI.kml"
@@ -94,6 +104,11 @@ root = "EPKK"
 type = "kml"
 source = "kml/EPKM.kml"
 root = "EPKM"
+
+[data.epko_kml]
+type = "kml"
+source = "kml/EPKO.kml"
+root = "EPKO"
 
 [data.epkp_kml]
 type = "kml"
@@ -119,6 +134,11 @@ root = "EPKW"
 type = "kml"
 source = "kml/EPLB.kml"
 root = "EPLB"
+
+[data.epli_kml]
+type = "kml"
+source = "kml/EPLI.kml"
+root = "EPLI"
 
 [data.epll_kml]
 type = "kml"
@@ -269,6 +289,11 @@ root = "EPSC"
 type = "kml"
 source = "kml/EPSD.kml"
 root = "EPSD"
+
+[data.epsk_kml]
+type = "kml"
+source = "kml/EPSK.kml"
+root = "EPSK"
 
 [data.epss_kml]
 type = "kml"
