@@ -5,7 +5,7 @@
 
 | Map | OSM selection |
 | --- | --- |
-| GEO BUILT-UP AREAS | outlines of `landuse=residential/commercial/retail` around `place=city/town` with `population` >= 50 000 |
+| GEO CITY BOUNDARIES | administrative boundary (`boundary=administrative`, `admin_level` 6-8, named like the town) of every `place=city/town` with `population` >= 50 000; neighbouring towns merged into one outline (GOP, Trójmiasto) |
 | GEO RIVERS | `waterway=river` of the main rivers only: Wisła, Odra, Warta, Narew, Bug, San, Noteć, Pilica, Wieprz, Bóbr, Nysa Łużycka (branches such as Martwa Wisła are left out) |
 | GEO RAILWAYS | `railway=rail` + `usage=main`, without `service=*` (no sidings, yards, spurs) |
 | GEO NATIONAL ROADS (DK) | `highway=trunk/primary` with a 1-2 digit `ref` (drogi krajowe) |
@@ -27,11 +27,8 @@ Done in EPSG:2180 (metres), parameters in `PARAMS` at the top of the script:
 - short leftovers dropped (5-8 km unless they connect to other lines at both
   ends, anything under 300 m always), everything clipped to the Polish
   border plus 2 km;
-- built-up areas: landuse polygons glued by 300 m, smoothed by 600 m, thin
-  village ribbons removed by a 500 m opening, cut to a circle around each
-  town (max(3 km, 1.3 km x sqrt(population / 10 000))), holes removed,
-  areas under 4 km² dropped; every outline is then simplified until it has
-  at most 50 segments (100 for agglomerations of 400 000+ inhabitants).
+- city boundaries: holes removed, neighbouring towns merged, outlines
+  simplified with a 300 m tolerance.
 
 ## Running
 

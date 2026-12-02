@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build generalized OpenStreetMap background maps (rivers, roads, railways,
-built-up areas) for EPWW/Plugins/TopSky/RADAR/TopSkyMaps.txt.
+city boundaries) for EPWW/Plugins/TopSky/RADAR/TopSkyMaps.txt.
 
 Data: (c) OpenStreetMap contributors, ODbL 1.0 - https://www.openstreetmap.org/copyright
 
@@ -20,7 +20,6 @@ generalization settings.
 """
 
 import argparse
-import math
 import os
 import pickle
 import re
@@ -67,23 +66,14 @@ PARAMS = {
         "simplify": 600,
         "min_part": 8000,
     },
-    "builtup": {
-        "landuse": ("residential", "commercial", "retail"),
+    "cities": {
         "min_population": 50_000,     # place=city/town with population >= this
-        "close": 300,                 # buffer +d / -d: glue neighbouring blocks
-        "smooth": 600,                # buffer +d / -d again: fill notches, round edges
-        "open": 500,                  # buffer -d / +d: drop thin village ribbons
-        "search_radius": 25_000,      # only landuse this close to such a town is used
-        "place_radius": 1500,         # outline must lie within this of the place node
-        # outlines are cut to a circle around each town:
-        # radius = max(reach_min, reach_k * sqrt(population / 10 000))
-        "reach_min": 3000,
-        "reach_k": 1300,
-        "min_area": 4_000_000,
-        "simplify": 500,              # starting tolerance, raised until the cap fits
-        "max_segments": 50,           # per outline
-        "max_segments_big": 100,      # outlines whose towns add up to >= big_population
-        "big_population": 400_000,
+        # administrative boundary: smallest admin_level 6-8 area carrying the
+        # town's name around its place node; neighbouring towns are merged
+        # into one outline (GOP, Trojmiasto)
+        "city_levels": ("6", "7", "8"),
+        "simplify": 300,
+        "min_area": 1_000_000,        # drop enclaves / slivers after merging
     },
 }
 
@@ -96,12 +86,12 @@ COLORS = [
     ("GEO_MOTORWAY", (128, 112, 86)),
     ("GEO_ROAD", (120, 112, 98)),
     ("GEO_RAIL", (76, 76, 76)),
-    ("GEO_BUILTUP", (86, 86, 86)),
+    ("GEO_CITY", (86, 86, 86)),
 ]
 
 # (map name, colour, style, key in the generated geometry dict)
 MAPS = [
-    ("GEO BUILT-UP AREAS", "GEO_BUILTUP", "SOLID", "builtup"),
+    ("GEO CITY BOUNDARIES", "GEO_CITY", "SOLID", "cities"),
     ("GEO RIVERS", "GEO_RIVER", "SOLID", "rivers"),
     ("GEO RAILWAYS", "GEO_RAIL", "SOLID", "railways"),
     ("GEO NATIONAL ROADS (DK)", "GEO_ROAD", "SOLID", "national_roads"),
@@ -145,8 +135,8 @@ def read_osm(pbf):
         "motorways": [],
         "national_roads": [],
         "railways": [],
-        "landuse": [],
         "places": [],                  # (name, population, Point)
+        "cities": [],                  # (name, admin_level, MultiPolygon)
         "border": None,
     }
     keep = osmium.filter.TagFilter(
@@ -155,11 +145,11 @@ def read_osm(pbf):
         ("railway", "rail"),
         ("place", "city"), ("place", "town"),
         ("admin_level", "2"),
-        *[("landuse", v) for v in PARAMS["builtup"]["landuse"]],
+        *[("admin_level", v) for v in PARAMS["cities"]["city_levels"]],
     )
     area_filter = osmium.filter.TagFilter(
         ("admin_level", "2"),
-        *[("landuse", v) for v in PARAMS["builtup"]["landuse"]],
+        *[("admin_level", v) for v in PARAMS["cities"]["city_levels"]],
     )
     fp = (osmium.FileProcessor(pbf)
           .with_locations()
@@ -184,10 +174,12 @@ def read_osm(pbf):
                 geom = shapely.from_wkb(wkb.create_multipolygon(o))
             except Exception:
                 continue
-            if t.get("admin_level") == "2" and t.get("ISO3166-1") == "PL":
+            level = t.get("admin_level")
+            if level == "2" and t.get("ISO3166-1") == "PL":
                 data["border"] = geom
-            elif t.get("landuse") in PARAMS["builtup"]["landuse"]:
-                data["landuse"].append(geom)
+            elif (level in PARAMS["cities"]["city_levels"] and
+                  t.get("boundary") == "administrative" and "name" in t):
+                data["cities"].append((t.get("name"), level, geom))
             continue
         if not o.is_way():
             continue
@@ -363,55 +355,34 @@ def components(lines, tol):
     return list(groups.values())
 
 
-def build_builtup(landuse, places, area, p):
+def build_cities(places, cities, area, p):
+    """Simplified administrative boundaries of the larger towns."""
+    by_name = defaultdict(list)
+    for name, level, geom in cities:
+        by_name[name].append(geom)
     big = [(n, pop, project(pt, TO_M)) for n, pop, pt in places
            if pop >= p["min_population"]]
     big = [b for b in big if area.contains(b[2])]
-    near = unary_union([pt.buffer(p["search_radius"]) for _, _, pt in big])
-    shapely.prepare(near)
-    polys = [project(g, TO_M) for g in landuse]
-    polys = [g if g.is_valid else shapely.make_valid(g) for g in polys]
-    polys = [g for g in polys if near.intersects(g)]
-    log(f"  {len(polys)} of {len(landuse)} landuse polygons near {len(big)} towns")
-    log("  closing")
-    merged = unary_union(shapely.buffer(polys, p["close"]))
-    merged = merged.buffer(-p["close"])
-    log("  smoothing")
-    merged = merged.buffer(p["smooth"]).buffer(-p["smooth"])
-    log("  opening")
-    merged = merged.buffer(-p["open"]).buffer(p["open"])
-    reach = unary_union([pt.buffer(max(p["reach_min"],
-                                       p["reach_k"] * math.sqrt(n / 10_000)))
-                         for _, n, pt in big])
-    merged = merged.intersection(area).intersection(reach)
-    blobs = [g for g in getattr(merged, "geoms", [merged]) if g.area >= p["min_area"]]
-    tree = shapely.STRtree(blobs)
-    pop = defaultdict(int)            # blob index -> population of its towns
-    for _, n, pt in big:
-        for j in tree.query(pt.buffer(p["place_radius"]), predicate="intersects"):
-            pop[int(j)] += n
-    log(f"  {len(big)} towns >= {p['min_population']} -> {len(pop)} outlines")
+    bounds, missing = [], []
+    for name, _, pt in big:
+        found = [g for g in (project(c, TO_M) for c in by_name.get(name, []))
+                 if g.contains(pt)]
+        if found:
+            bounds.append(min(found, key=lambda g: g.area))
+        else:
+            missing.append(name)
+    if missing:
+        log(f"  no administrative boundary for: {', '.join(sorted(missing))}")
+    merged = unary_union(bounds)
+    polys = [g for g in getattr(merged, "geoms", [merged]) if not g.is_empty]
+    log(f"  {len(big)} towns >= {p['min_population']} -> {len(polys)} outlines")
     out = []
-    for j in sorted(pop, key=lambda j: (blobs[j].centroid.y, blobs[j].centroid.x)):
-        cap = (p["max_segments_big"] if pop[j] >= p["big_population"]
-               else p["max_segments"])
-        ring = capped_ring(shapely.Polygon(blobs[j].exterior), p["simplify"], cap)
-        if ring is not None:
-            out.append(ring)
+    for poly in sorted(polys, key=lambda g: (g.centroid.y, g.centroid.x)):
+        s = shapely.Polygon(poly.exterior).simplify(p["simplify"])
+        for part in getattr(s, "geoms", [s]):
+            if not part.is_empty and part.area >= p["min_area"]:
+                out.append(LineString(part.exterior.coords))
     return out, len(big)
-
-
-def capped_ring(poly, tol, cap):
-    """Simplify an outline until it has at most `cap` segments."""
-    while True:
-        s = poly.simplify(tol)
-        parts = [g for g in getattr(s, "geoms", [s]) if not g.is_empty]
-        if not parts:
-            return None
-        s = max(parts, key=lambda g: g.area)
-        if len(s.exterior.coords) - 1 <= cap:
-            return LineString(s.exterior.coords)
-        tol *= 1.2
 
 
 # --------------------------------------------------------------------------
@@ -493,11 +464,15 @@ def main():
     rd = osmium.io.Reader(args.pbf, osmium.osm.osm_entity_bits.NOTHING)
     stamp = rd.header().get("osmosis_replication_timestamp") or "unknown"
     rd.close()
+    d = None
     if args.cache and os.path.exists(args.cache):
         log(f"using cached OSM data {args.cache}")
         with open(args.cache, "rb") as f:
             d = pickle.load(f)
-    else:
+        if "cities" not in d:
+            log("cache predates city boundaries, re-reading")
+            d = None
+    if d is None:
         log(f"reading {args.pbf} ({stamp})")
         d = read_osm(args.pbf)
         d["rivers"] = dict(d["rivers"])
@@ -514,9 +489,9 @@ def main():
         log(key)
         lines = clip(merge([project(l, TO_M) for l in d[key]]), area)
         geoms[key] = generalize_lines(lines, PARAMS[key])
-    log("built-up areas")
-    geoms["builtup"], ntowns = build_builtup(d["landuse"], d["places"], border,
-                                             PARAMS["builtup"])
+    log("city boundaries")
+    geoms["cities"], ntowns = build_cities(d["places"], d["cities"], border,
+                                           PARAMS["cities"])
 
     block, stats = render(geoms, stamp)
     if args.out:
@@ -530,7 +505,7 @@ def main():
         total += recs
         print(f"{name:32} {n:9d} {recs:12d}")
     print(f"{'total':32} {'':9} {total:12d}")
-    print(f"towns >= {PARAMS['builtup']['min_population']}: {ntowns}")
+    print(f"towns >= {PARAMS['cities']['min_population']}: {ntowns}")
 
 
 if __name__ == "__main__":
