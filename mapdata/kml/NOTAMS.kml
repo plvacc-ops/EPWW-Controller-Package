@@ -2,20 +2,20 @@
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
 <Document>
 	<name>NOTAMS.kml</name>
-	<StyleMap id="m_ylw-pushpin">
+	<StyleMap id="m_ylw-pushpin1">
 		<Pair>
 			<key>normal</key>
 			<styleUrl>#s_ylw-pushpin</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+			<styleUrl>#s_ylw-pushpin_hl41</styleUrl>
 		</Pair>
 	</StyleMap>
-	<StyleMap id="m_ylw-pushpin1">
+	<StyleMap id="m_ylw-pushpin13">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin5</styleUrl>
+			<styleUrl>#s_ylw-pushpin50</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -25,7 +25,7 @@
 	<StyleMap id="m_ylw-pushpin30">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin00</styleUrl>
+			<styleUrl>#s_ylw-pushpin001</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -42,7 +42,7 @@
 			<styleUrl>#s_ylw-pushpin_hl040</styleUrl>
 		</Pair>
 	</StyleMap>
-	<StyleMap id="m_ylw-pushpin4">
+	<StyleMap id="m_ylw-pushpin40">
 		<Pair>
 			<key>normal</key>
 			<styleUrl>#s_ylw-pushpin05</styleUrl>
@@ -52,10 +52,20 @@
 			<styleUrl>#s_ylw-pushpin_hl11</styleUrl>
 		</Pair>
 	</StyleMap>
-	<StyleMap id="msn_ylw-pushpin0">
+	<StyleMap id="msn_ylw-pushpin">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#sn_ylw-pushpin0</styleUrl>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_ylw-pushpin02">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin02</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -69,7 +79,7 @@
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#sh_ylw-pushpin</styleUrl>
+			<styleUrl>#sh_ylw-pushpin2</styleUrl>
 		</Pair>
 	</StyleMap>
 	<Style id="s_ylw-pushpin">
@@ -88,7 +98,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="s_ylw-pushpin00">
+	<Style id="s_ylw-pushpin000">
 		<IconStyle>
 			<scale>1.1</scale>
 			<Icon>
@@ -100,7 +110,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="s_ylw-pushpin000">
+	<Style id="s_ylw-pushpin001">
 		<IconStyle>
 			<scale>1.1</scale>
 			<Icon>
@@ -124,7 +134,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="s_ylw-pushpin5">
+	<Style id="s_ylw-pushpin50">
 		<IconStyle>
 			<scale>1.1</scale>
 			<Icon>
@@ -132,22 +142,6 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
-		<PolyStyle>
-			<color>33ffffff</color>
-		</PolyStyle>
-	</Style>
-	<Style id="s_ylw-pushpin_hl">
-		<IconStyle>
-			<scale>1.3</scale>
-			<Icon>
-				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
-			</Icon>
-			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
-		</IconStyle>
-		<LineStyle>
-			<color>ff0000ff</color>
-			<width>2</width>
-		</LineStyle>
 		<PolyStyle>
 			<color>33ffffff</color>
 		</PolyStyle>
@@ -200,7 +194,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="sh_ylw-pushpin">
+	<Style id="s_ylw-pushpin_hl41">
 		<IconStyle>
 			<scale>1.3</scale>
 			<Icon>
@@ -209,8 +203,30 @@
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
 		<LineStyle>
-			<color>dbb18ff4</color>
+			<color>ff0000ff</color>
+			<width>2</width>
 		</LineStyle>
+		<PolyStyle>
+			<color>33ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>33ffffff</color>
+		</PolyStyle>
 	</Style>
 	<Style id="sh_ylw-pushpin0">
 		<IconStyle>
@@ -227,7 +243,37 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="sn_ylw-pushpin0">
+	<Style id="sh_ylw-pushpin2">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>dbb18ff4</color>
+		</LineStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>33ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin02">
 		<IconStyle>
 			<scale>1.1</scale>
 			<Icon>
@@ -256,12 +302,11 @@
 	</Style>
 	<Folder>
 		<name>NOTAMS</name>
-		<open>1</open>
 		<Folder>
 			<name>EPBC VFR SUP 30/26</name>
 			<Placemark>
 				<name>RWY 10L/28R</name>
-				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<styleUrl>#m_ylw-pushpin1</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -275,7 +320,7 @@
 			</Placemark>
 			<Placemark>
 				<name>RWY 10R/28L</name>
-				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<styleUrl>#m_ylw-pushpin1</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -309,7 +354,7 @@
 			<name>EPBY E4107/26</name>
 			<Placemark>
 				<name>TWY D CLSD</name>
-				<styleUrl>#msn_ylw-pushpin0</styleUrl>
+				<styleUrl>#msn_ylw-pushpin02</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -326,7 +371,7 @@
 			<name>EPBY E4167/26</name>
 			<Placemark>
 				<name>X OF TWY D AND TWY E3 CLSD</name>
-				<styleUrl>#msn_ylw-pushpin0</styleUrl>
+				<styleUrl>#msn_ylw-pushpin02</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -340,7 +385,7 @@
 			</Placemark>
 		</Folder>
 		<Folder>
-			<name>EPKK A2452/26</name>
+			<name>EPKK A3510/26</name>
 			<Style>
 				<ListStyle>
 					<listItemType>check</listItemType>
@@ -350,7 +395,7 @@
 			</Style>
 			<Placemark>
 				<name>TWY H CLSD</name>
-				<styleUrl>#m_ylw-pushpin1</styleUrl>
+				<styleUrl>#m_ylw-pushpin13</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -367,13 +412,44 @@
 			<name>EPKT SUP 176/26</name>
 			<Placemark>
 				<name>TASK 1</name>
-				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
 						<LinearRing>
 							<coordinates>
-								19.06603091242626,50.4712680975455,0 19.06604035224599,50.47080041069017,0 19.06876947590881,50.47078643411925,0 19.06876449965466,50.47125100211612,0 19.06603091242626,50.4712680975455,0 
+								19.0659338172495,50.47126498223816,0 19.06594090216428,50.47079586338423,0 19.06876947590881,50.47078643411925,0 19.06876449965466,50.47125100211612,0 19.0659338172495,50.47126498223816,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+			<Placemark>
+				<name>TASK2</name>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								19.06592839649882,50.47216384719386,0 19.06593483408198,50.47126457937638,0 19.06846368724895,50.47125471500119,0 19.06845578106551,50.47216112314052,0 19.06592839649882,50.47216384719386,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>EPRA H3639/26</name>
+			<Placemark>
+				<name>TWY M1 CLSD</name>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								21.2063535170693,51.39072499732954,0 21.20620166341904,51.39085486287739,0 21.20618520921956,51.39093360541425,0 21.20619148019985,51.39108017350427,0 21.20624774855339,51.39348572232047,0 21.20601350103115,51.39348887109206,0 21.20601054269863,51.39097301183366,0 21.20596227341526,51.39081504919655,0 21.20577094007313,51.39064025945408,0 21.20561323861176,51.3905580859228,0 21.20658897332786,51.39068176185511,0 21.2063535170693,51.39072499732954,0 
 							</coordinates>
 						</LinearRing>
 					</outerBoundaryIs>
@@ -401,7 +477,7 @@
 			<name>EPSY E3712/26</name>
 			<Placemark>
 				<name>TWY S CLSD</name>
-				<styleUrl>#m_ylw-pushpin4</styleUrl>
+				<styleUrl>#m_ylw-pushpin40</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -418,7 +494,7 @@
 			<name>EPSY E3713/26</name>
 			<Placemark>
 				<name>APN 2 CLSD</name>
-				<styleUrl>#m_ylw-pushpin4</styleUrl>
+				<styleUrl>#m_ylw-pushpin40</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -446,9 +522,10 @@
 		</Folder>
 		<Folder>
 			<name>EPWR SUP 159/26</name>
+			<open>1</open>
 			<Placemark>
 				<name>Terminal Construction</name>
-				<styleUrl>#m_ylw-pushpin1</styleUrl>
+				<styleUrl>#m_ylw-pushpin13</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -462,7 +539,7 @@
 			</Placemark>
 			<Placemark>
 				<name>APN6 construction</name>
-				<styleUrl>#m_ylw-pushpin1</styleUrl>
+				<styleUrl>#m_ylw-pushpin13</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -479,7 +556,7 @@
 			<name>EPWR H3013/26</name>
 			<Placemark>
 				<name>TWY A3 FOLLOW ME ONLY</name>
-				<styleUrl>#m_ylw-pushpin300</styleUrl>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -496,7 +573,7 @@
 			<name>EPWR H3166/26</name>
 			<Placemark>
 				<name>STND 211 CLSD</name>
-				<styleUrl>#m_ylw-pushpin300</styleUrl>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
