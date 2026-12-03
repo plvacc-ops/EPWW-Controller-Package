@@ -56,7 +56,6 @@ Settings	SettingsfileTAGS	\EPWW\Settings\RADAR\P21-TAGS.txt
 Settings	SettingsfileTAKEOFF	\EPWW\Settings\RADAR\TAKEOFF.txt
 Settings	SettingsfileTAXIIN	\EPWW\Settings\RADAR\TAXIIIN.txt
 Settings	SettingsfileTAXIOUT	\EPWW\Settings\RADAR\TAXIOUT.txt
-Settings	SettingsfileVCCS	\EPWW\Settings\RADAR\G2G_comms.txt
 Settings	SettingsfileVOICE	\EPWW\Settings\VoiceChannels.txt
 Settings	AselKey	5111808
 Settings	FreqKey	3604480
@@ -79,8 +78,6 @@ Sounds	Sound15	\EPWW\Sounds\new_atis.wav
 Sounds	Sound16	\EPWW\Sounds\handoff_refused.wav
 Sounds	Sound17	\EPWW\Sounds\pointout.wav
 Sounds	Sound18	\EPWW\Sounds\startup.wav
-TeamSpeakVccs	TsVccsMiniControlX	2
-TeamSpeakVccs	TsVccsMiniControlY	46
 LastSession	callsign	%%_OBS
 LastSession	atis2	REPLACE %% WITH YOUR INITIALS
 LastSession	atis3	JAN NOWAK - JN_OBS
