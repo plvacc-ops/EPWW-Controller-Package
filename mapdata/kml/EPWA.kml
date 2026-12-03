@@ -10083,7 +10083,7 @@
 		<Folder>
 			<name>TaxiwayLabels</name>
 			<Placemark>
-				<name>A0</name>
+				<name>A0#1</name>
 				<LookAt>
 					<longitude>20.95767841733478</longitude>
 					<latitude>52.17839089827147</latitude>
@@ -10100,7 +10100,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>A0</name>
+				<name>A0#2</name>
 				<LookAt>
 					<longitude>20.95841174737506</longitude>
 					<latitude>52.17924279535139</latitude>
@@ -10168,7 +10168,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>A4</name>
+				<name>A4#1</name>
 				<LookAt>
 					<longitude>20.96904000716884</longitude>
 					<latitude>52.16871438391896</latitude>
@@ -10185,7 +10185,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>A4</name>
+				<name>A4#2</name>
 				<LookAt>
 					<longitude>20.97235329300247</longitude>
 					<latitude>52.16502193673536</latitude>
@@ -10253,7 +10253,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>A8</name>
+				<name>A8#1</name>
 				<LookAt>
 					<longitude>20.983682649229</longitude>
 					<latitude>52.15015812334598</latitude>
@@ -10270,7 +10270,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>A8</name>
+				<name>A8#2</name>
 				<LookAt>
 					<longitude>20.9819398389825</longitude>
 					<latitude>52.15332717208566</latitude>
@@ -10644,7 +10644,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>M3</name>
+				<name>M3#1</name>
 				<LookAt>
 					<longitude>20.97020384674569</longitude>
 					<latitude>52.16903615966913</latitude>
@@ -10661,7 +10661,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>M3</name>
+				<name>M3#2</name>
 				<LookAt>
 					<longitude>20.97328351123532</longitude>
 					<latitude>52.16685945925926</latitude>
@@ -10831,7 +10831,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>S3</name>
+				<name>S3#1</name>
 				<LookAt>
 					<longitude>20.96195197599375</longitude>
 					<latitude>52.17536979441881</latitude>
@@ -10848,7 +10848,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>S3</name>
+				<name>S3#2</name>
 				<LookAt>
 					<longitude>20.96154946340119</longitude>
 					<latitude>52.17347233636804</latitude>
@@ -10882,7 +10882,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>U2</name>
+				<name>U2#1</name>
 				<LookAt>
 					<longitude>20.96623852776886</longitude>
 					<latitude>52.17850943228153</latitude>
@@ -10899,7 +10899,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>U2</name>
+				<name>U2#2</name>
 				<LookAt>
 					<longitude>20.96897458058391</longitude>
 					<latitude>52.17678768307353</latitude>
@@ -11103,7 +11103,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Z4</name>
+				<name>Z4#1</name>
 				<LookAt>
 					<longitude>20.97176116538841</longitude>
 					<latitude>52.17690146553078</latitude>
@@ -11120,7 +11120,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Z4</name>
+				<name>Z4#2</name>
 				<LookAt>
 					<longitude>20.97295932627646</longitude>
 					<latitude>52.17542053935066</latitude>
@@ -13737,7 +13737,7 @@
 		<Folder>
 			<name>BuildingLabels</name>
 			<Placemark>
-				<name>Cargo</name>
+				<name>Cargo#1</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13761,7 +13761,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Cargo</name>
+				<name>Cargo#2</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13809,7 +13809,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Hangar</name>
+				<name>Hangar#1</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13833,7 +13833,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Hangar</name>
+				<name>Hangar#2</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13857,7 +13857,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Hangar</name>
+				<name>Hangar#3</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13881,7 +13881,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Hangar</name>
+				<name>Hangar#4</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>
@@ -13905,7 +13905,7 @@
 				</Point>
 			</Placemark>
 			<Placemark>
-				<name>Hangar</name>
+				<name>Hangar#5</name>
 				<LookAt>
 					<gx:TimeStamp><when>2025-03-29</when>
 </gx:TimeStamp>

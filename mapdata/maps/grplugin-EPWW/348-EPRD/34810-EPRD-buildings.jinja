@@ -1,0 +1,8 @@
+MAP:Buildings
+AIRPORT:EPRD,EPWW
+FOLDER:Airport Layout
+ACTIVE:1
+
+{% for name, geom in data.eprd_kml['Buildings'].items() %}
+    {{- geom | to_poly(name, 'building') }}
+{% endfor %}

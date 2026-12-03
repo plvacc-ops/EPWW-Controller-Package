@@ -15,10 +15,20 @@ type = "kml"
 source = "kml/EPBK.kml"
 root = "EPBK"
 
+[data.epbo_kml]
+type = "kml"
+source = "kml/EPBO.kml"
+root = "EPBO"
+
 [data.epby_kml]
 type = "kml"
 source = "kml/EPBY.kml"
 root = "EPBY"
+
+[data.epcd_kml]
+type = "kml"
+source = "kml/EPCD.kml"
+root = "EPCD"
 
 [data.epel_kml]
 type = "kml"
@@ -29,6 +39,16 @@ root = "EPEL"
 type = "kml"
 source = "kml/EPGD.kml"
 root = "EPGD"
+
+[data.epge_kml]
+type = "kml"
+source = "kml/EPGE.kml"
+root = "EPGE"
+
+[data.epgi_kml]
+type = "kml"
+source = "kml/EPGI.kml"
+root = "EPGI"
 
 [data.epgl_kml]
 type = "kml"
@@ -50,10 +70,35 @@ type = "kml"
 source = "kml/EPJA.kml"
 root = "EPJA"
 
+[data.epjg_kml]
+type = "kml"
+source = "kml/EPJG.kml"
+root = "EPJG"
+
+[data.epjs_kml]
+type = "kml"
+source = "kml/EPJS.kml"
+root = "EPJS"
+
 [data.epka_kml]
 type = "kml"
 source = "kml/EPKA.kml"
 root = "EPKA"
+
+[data.epkc_kml]
+type = "kml"
+source = "kml/EPKC.kml"
+root = "EPKC"
+
+[data.epke_kml]
+type = "kml"
+source = "kml/EPKE.kml"
+root = "EPKE"
+
+[data.epkg_kml]
+type = "kml"
+source = "kml/EPKG.kml"
+root = "EPKG"
 
 [data.epki_kml]
 type = "kml"
@@ -70,6 +115,11 @@ type = "kml"
 source = "kml/EPKM.kml"
 root = "EPKM"
 
+[data.epko_kml]
+type = "kml"
+source = "kml/EPKO.kml"
+root = "EPKO"
+
 [data.epkp_kml]
 type = "kml"
 source = "kml/EPKP.kml"
@@ -85,10 +135,20 @@ type = "kml"
 source = "kml/EPKT.kml"
 root = "EPKT"
 
+[data.epkw_kml]
+type = "kml"
+source = "kml/EPKW.kml"
+root = "EPKW"
+
 [data.eplb_kml]
 type = "kml"
 source = "kml/EPLB.kml"
 root = "EPLB"
+
+[data.epli_kml]
+type = "kml"
+source = "kml/EPLI.kml"
+root = "EPLI"
 
 [data.epll_kml]
 type = "kml"
@@ -105,6 +165,11 @@ type = "kml"
 source = "kml/EPLS.kml"
 root = "EPLS"
 
+[data.eplu_kml]
+type = "kml"
+source = "kml/EPLU.kml"
+root = "EPLU"
+
 [data.epml_kml]
 type = "kml"
 source = "kml/EPML.kml"
@@ -114,6 +179,21 @@ root = "EPML"
 type = "kml"
 source = "kml/EPMO.kml"
 root = "EPMO"
+
+[data.epmr_kml]
+type = "kml"
+source = "kml/EPMR.kml"
+root = "EPMR"
+
+[data.epmx_kml]
+type = "kml"
+source = "kml/EPMX.kml"
+root = "EPMX"
+
+[data.epmy_kml]
+type = "kml"
+source = "kml/EPMY.kml"
+root = "EPMY"
 
 [data.epnc_kml]
 type = "kml"
@@ -135,6 +215,21 @@ type = "kml"
 source = "kml/EPOD.kml"
 root = "EPOD"
 
+[data.epom_kml]
+type = "kml"
+source = "kml/EPOM.kml"
+root = "EPOM"
+
+[data.epop_kml]
+type = "kml"
+source = "kml/EPOP.kml"
+root = "EPOP"
+
+[data.eppb_kml]
+type = "kml"
+source = "kml/EPPB.kml"
+root = "EPPB"
+
 [data.eppg_kml]
 type = "kml"
 source = "kml/EPPG.kml"
@@ -144,6 +239,11 @@ root = "EPPG"
 type = "kml"
 source = "kml/EPPI.kml"
 root = "EPPI"
+
+[data.eppk_kml]
+type = "kml"
+source = "kml/EPPK.kml"
+root = "EPPK"
 
 [data.eppl_kml]
 type = "kml"
@@ -170,6 +270,26 @@ type = "kml"
 source = "kml/EPRA.kml"
 root = "EPRA"
 
+[data.eprd_kml]
+type = "kml"
+source = "kml/EPRD.kml"
+root = "EPRD"
+
+[data.eprg_kml]
+type = "kml"
+source = "kml/EPRG.kml"
+root = "EPRG"
+
+[data.eprp_kml]
+type = "kml"
+source = "kml/EPRP.kml"
+root = "EPRP"
+
+[data.epru_kml]
+type = "kml"
+source = "kml/EPRU.kml"
+root = "EPRU"
+
 [data.eprz_kml]
 type = "kml"
 source = "kml/EPRZ.kml"
@@ -184,6 +304,26 @@ root = "EPSC"
 type = "kml"
 source = "kml/EPSD.kml"
 root = "EPSD"
+
+[data.epsk_kml]
+type = "kml"
+source = "kml/EPSK.kml"
+root = "EPSK"
+
+[data.epss_kml]
+type = "kml"
+source = "kml/EPSS.kml"
+root = "EPSS"
+
+[data.epst_kml]
+type = "kml"
+source = "kml/EPST.kml"
+root = "EPST"
+
+[data.epsu_kml]
+type = "kml"
+source = "kml/EPSU.kml"
+root = "EPSU"
 
 [data.epsy_kml]
 type = "kml"
@@ -200,6 +340,11 @@ type = "kml"
 source = "kml/EPWA.kml"
 root = "EPWA"
 
+[data.epwk_kml]
+type = "kml"
+source = "kml/EPWK.kml"
+root = "EPWK"
+
 [data.epwr_kml]
 type = "kml"
 source = "kml/EPWR.kml"
@@ -209,6 +354,21 @@ root = "EPWR"
 type = "kml"
 source = "kml/EPWS.kml"
 root = "EPWS"
+
+[data.epwt_kml]
+type = "kml"
+source = "kml/EPWT.kml"
+root = "EPWT"
+
+[data.epza_kml]
+type = "kml"
+source = "kml/EPZA.kml"
+root = "EPZA"
+
+[data.epze_kml]
+type = "kml"
+source = "kml/EPZE.kml"
+root = "EPZE"
 
 [data.epzg_kml]
 type = "kml"
@@ -224,6 +384,11 @@ root = "EPZP"
 type = "kml"
 source = "kml/EPZR.kml"
 root = "EPZR"
+
+[data.epzw_kml]
+type = "kml"
+source = "kml/EPZW.kml"
+root = "EPZW"
 
 [data.notams_kml]
 type = "kml"
