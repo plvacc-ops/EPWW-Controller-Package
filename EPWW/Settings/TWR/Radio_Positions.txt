@@ -1,0 +1,127 @@
+PROFILE
+PROFILE:%%_OBS:250:0
+ATIS2:REPLACE %% WITH YOUR INITIALS
+ATIS3:JAN NOWAK - JN_OBS
+ATIS4:
+
+PROFILE:EPBC_I_TWR:30:4
+ATIS2:Babice Information
+ATIS3:Aerodrome Flight Information Service
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPML_I_TWR:30:4
+ATIS2:Mielec Information
+ATIS3:Aerodrome Flight Information Service
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPBA_R_TWR:30:4
+ATIS2:Bielsko Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPBK_R_TWR:30:4
+ATIS2:Bialystok Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPEL_R_TWR:30:4
+ATIS2:Elblag Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPGL_R_TWR:30:4
+ATIS2:Gliwice Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPGY_R_TWR:30:4
+ATIS2:Grady Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPIN_R_TWR:30:4
+ATIS2:Inowroclaw Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPJA_R_TWR:30:4
+ATIS2:Jastarnia Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKA_R_TWR:30:4
+ATIS2:Maslow Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKI_R_TWR:30:4
+ATIS2:Kikity Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKM_R_TWR:30:4
+ATIS2:Katowice Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKP_R_TWR:30:4
+ATIS2:Pobiednik Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKR_R_TWR:30:4
+ATIS2:Krosno Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPLR_R_TWR:30:4
+ATIS2:Radawiec Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPNC_R_TWR:30:4
+ATIS2:Chrcynno Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPLS_R_TWR:30:4
+ATIS2:Leszno Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPNL_R_TWR:30:4
+ATIS2:Lososina Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPNT_R_TWR:30:4
+ATIS2:Nowy Targ Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPOD_R_TWR:30:4
+ATIS2:Dajtki Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPPG_R_TWR:30:4
+ATIS2:Kakolewo Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPPI_R_TWR:30:4
+ATIS2:Pila Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPPL_R_TWR:30:4
+ATIS2:Plock Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPPT_R_TWR:30:4
+ATIS2:Piotrkow Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPPZ_R_TWR:30:4
+ATIS2:Przasnysz Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPSD_R_TWR:30:4
+ATIS2:Szczecin Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPTO_R_TWR:30:4
+ATIS2:Torun Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPWS_R_TWR:30:4
+ATIS2:Szymanow Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPZP_R_TWR:30:4
+ATIS2:Przylep Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPZR_R_TWR:30:4
+ATIS2:Zar Radio
+ATIS3:Class G Airspace
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+END
