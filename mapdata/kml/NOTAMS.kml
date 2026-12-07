@@ -2,6 +2,18 @@
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
 <Document>
 	<name>NOTAMS.kml</name>
+	<open>1</open>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
 	<StyleMap id="m_ylw-pushpin1">
 		<Pair>
 			<key>normal</key>
@@ -98,6 +110,22 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
+	<Style id="s_ylw-pushpin0">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>40ffffff</color>
+		</PolyStyle>
+	</Style>
 	<Style id="s_ylw-pushpin000">
 		<IconStyle>
 			<scale>1.1</scale>
@@ -144,6 +172,22 @@
 		</IconStyle>
 		<PolyStyle>
 			<color>33ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>40ffffff</color>
 		</PolyStyle>
 	</Style>
 	<Style id="s_ylw-pushpin_hl01">
@@ -218,8 +262,6 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
-		<BalloonStyle>
-		</BalloonStyle>
 		<LineStyle>
 			<color>ff0000ff</color>
 			<width>2</width>
@@ -263,8 +305,6 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
-		<BalloonStyle>
-		</BalloonStyle>
 		<LineStyle>
 			<color>ff0000ff</color>
 			<width>2</width>
@@ -302,6 +342,7 @@
 	</Style>
 	<Folder>
 		<name>NOTAMS</name>
+		<open>1</open>
 		<Folder>
 			<name>EPBC VFR SUP 30/26</name>
 			<Placemark>
@@ -449,7 +490,7 @@
 					<outerBoundaryIs>
 						<LinearRing>
 							<coordinates>
-								21.2063535170693,51.39072499732954,0 21.20620166341904,51.39085486287739,0 21.20618520921956,51.39093360541425,0 21.20619148019985,51.39108017350427,0 21.20624774855339,51.39348572232047,0 21.20601350103115,51.39348887109206,0 21.20601054269863,51.39097301183366,0 21.20596227341526,51.39081504919655,0 21.20577094007313,51.39064025945408,0 21.20561323861176,51.3905580859228,0 21.20658897332786,51.39068176185511,0 21.2063535170693,51.39072499732954,0 
+								21.2063535170693,51.39072499732955,0 21.20620166341904,51.39085486287739,0 21.20618520921956,51.39093360541424,0 21.20619148019985,51.39108017350427,0 21.20624774855339,51.39348572232047,0 21.20601350103115,51.39348887109206,0 21.20601054269863,51.39097301183366,0 21.20596227341526,51.39081504919655,0 21.20577094007313,51.39064025945408,0 21.20561323861176,51.3905580859228,0 21.20658897332786,51.39068176185511,0 21.2063535170693,51.39072499732955,0 
 							</coordinates>
 						</LinearRing>
 					</outerBoundaryIs>
@@ -522,7 +563,6 @@
 		</Folder>
 		<Folder>
 			<name>EPWR SUP 159/26</name>
-			<open>1</open>
 			<Placemark>
 				<name>Terminal Construction</name>
 				<styleUrl>#m_ylw-pushpin13</styleUrl>
@@ -586,7 +626,24 @@
 				</Polygon>
 			</Placemark>
 		</Folder>
-		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+		<Folder>
+			<name>EPMO H3666/26</name>
+			<open>1</open>
+			<Placemark>
+				<name>TWY D</name>
+				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								20.64297907089492,52.45010250566359,0 20.64303950329282,52.45010775229916,0 20.64316016840952,52.45008490042544,0 20.6432725787911,52.45002725545908,0 20.64336625877729,52.44993177312173,0 20.64338748136806,52.44980532874549,0 20.64355754180795,52.44980300929704,0 20.6437196951463,52.44957521343992,0 20.64360541524382,52.44755812862755,0 20.6434102554208,52.44730460062426,0 20.64294703928189,52.44713508223996,0 20.64425780005124,52.44725447538157,0 20.64401076831661,52.44735278904267,0 20.64383633798137,52.44752840860195,0 20.64406339202314,52.45000055106038,0 20.64424593133798,52.45018742639299,0 20.64440152404622,52.45023009528475,0 20.64449792128337,52.45027792120241,0 20.64291067152481,52.4501248366806,0 20.64297907089492,52.45010250566359,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
 	</Folder>
 </Document>
 </kml>
