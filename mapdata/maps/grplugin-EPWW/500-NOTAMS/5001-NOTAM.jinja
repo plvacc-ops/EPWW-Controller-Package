@@ -139,3 +139,13 @@ ACTIVE:261001:261231:0:0000:2359
 {% for name, geom in data.notams_kml['EPWR SUP 159/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
+
+MAP:TWY D CLSD
+AIRPORT:EPMO,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261204:270304:0:0848:2359
+{% for name, geom in data.notams_kml['EPMO H3666/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
