@@ -1,5 +1,10 @@
 [data]
 
+[data.epar_kml]
+type = "kml"
+source = "kml/EPAR.kml"
+root = "EPAR"
+
 [data.epba_kml]
 type = "kml"
 source = "kml/EPBA.kml"
@@ -114,6 +119,11 @@ root = "EPKK"
 type = "kml"
 source = "kml/EPKM.kml"
 root = "EPKM"
+
+[data.epkn_kml]
+type = "kml"
+source = "kml/EPKN.kml"
+root = "EPKN"
 
 [data.epko_kml]
 type = "kml"
