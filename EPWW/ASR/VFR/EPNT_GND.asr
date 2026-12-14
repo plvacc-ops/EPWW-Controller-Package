@@ -17,6 +17,6 @@ DISABLEZOOMING:0
 DisplayRotation:327.40000
 TAGFAMILY:P21-TWR
 WINDOWAREA:49.456190:20.034674:49.467911:20.071024
-PLUGIN:Ground Radar plugin:AirportElevation:629
+PLUGIN:Ground Radar plugin:AirportElevation:2060
 PLUGIN:Ground Radar plugin:AirportRadius:2
 PLUGIN:Ground Radar plugin:GroundMode:EPNT
