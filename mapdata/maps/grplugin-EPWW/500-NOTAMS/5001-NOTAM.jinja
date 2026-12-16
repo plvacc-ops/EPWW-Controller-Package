@@ -50,7 +50,7 @@ FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
 ACTIVE:260826:261126:123456:1615:0440
-{% for name, geom in data.notams_kml['EPKK A2452/26'].items() %}
+{% for name, geom in data.notams_kml['EPKK A3510/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
