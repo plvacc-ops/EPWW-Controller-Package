@@ -137,3 +137,23 @@ ACTIVE:261204:270304:0:0848:2359
 {% for name, geom in data.notams_kml['EPMO H3666/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
+
+MAP:STAND 8-11 CLSD
+AIRPORT:EPRA,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261204:261231:0:0756:2359
+{% for name, geom in data.notams_kml['EPRA H3663/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+
+MAP:STAND 11 CLSD
+AIRPORT:EPPO,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261216:261218:0:1452:1800
+{% for name, geom in data.notams_kml['EPPO A3732/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
