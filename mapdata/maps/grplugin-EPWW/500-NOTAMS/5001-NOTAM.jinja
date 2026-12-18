@@ -58,9 +58,8 @@ FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
 FONTSIZE:=:15
-ACTIVE:261029:261206:1234567:0545:0715
-ACTIVE:261029:261206:1234567:1845:2015
-{% for name, geom in data.notams_kml['EPRZ E4023/26'].items() %}
+ACTIVE:261209:270309:1234567:1900:2100
+{% for name, geom in data.notams_kml['EPRZ E4520/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
@@ -113,7 +112,7 @@ COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
 BLOCKS:EPWR:211,211'
 ACTIVE:261013:261213:0:1731:2259
-{% for name, geom in data.notams_kml['EPWR H3166/26'].items() %}
+{% for name, geom in data.notams_kml['EPWR H3774/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
