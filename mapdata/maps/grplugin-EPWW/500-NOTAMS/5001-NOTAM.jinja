@@ -214,3 +214,41 @@ ACTIVE:261219:270131:0:0000:2359
 {% for name, geom in data.notams_kml['EPGL G1735/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
+
+{# NOTAM EPKP G1700/26 #}
+{% set epkp_notam = data.notams_kml.get('EPKP G1700/26', {}) %}
+{% if epkp_notam.get('CLSD') %}
+MAP:EPKP CLSD
+AIRPORT:EPKP,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+FONTSIZE:=:15
+ACTIVE:1
+{% for name, geom in epkp_notam['CLSD'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+{% endif %}
+
+{% if epkp_notam.get('TWY') %}
+MAP:EPKP TWY
+AIRPORT:EPKP,EPWW
+FOLDER:NOTAMS
+ACTIVE:1
+{% for name, geom in epkp_notam['TWY'].items() %}
+    {{- geom | to_poly(name, 'taxiway-grass') }}
+{% endfor %}
+{% endif %}
+
+{% if epkp_notam.get('TaxiwayLabels') %}
+MAP:EPKP Taxiway Labels
+AIRPORT:EPKP,EPWW
+FOLDER:NOTAMS
+ACTIVE:1
+ZOOM:400
+FONTSIZE:=:10
+COLOR:labels-twy
+{% for name, geom in epkp_notam['TaxiwayLabels'].items() %}
+    {{- geom | to_text(name.split('#')[0]) }}
+{% endfor %}
+{% endif %}
