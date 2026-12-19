@@ -698,6 +698,169 @@
 				</Polygon>
 			</Placemark>
 		</Folder>
+		<Folder id="24E0EB5B7B743C4AD9928">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPRJ G1587/26</name>
+			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
+			<Placemark id="25F18D00C9643C4AD9928">
+				<name>UNPAVED RWY 08L/26R CLOSED</name>
+				<LookAt>
+					<longitude>22.0529502583579</longitude>
+					<latitude>50.10521136181377</latitude>
+					<altitude>197.1980601728128</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30.00091392984654</gx:fovy>
+					<range>301.7830053599027</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								22.04286813684067,50.1053843102079,0 22.04287852564307,50.10488970069922,0 22.05337391632581,50.10493723613686,0 22.0533661997925,50.10544379084445,0 22.04286813684067,50.1053843102079,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="26021CD2CFE43C4AD9928">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPOP G1621/26</name>
+			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
+			<Placemark id="272D412B8AA43C4AD9928">
+				<name>RWY 07/25 (GRASS) CLSD.</name>
+				<LookAt>
+					<longitude>17.78459988603738</longitude>
+					<latitude>50.63462955030049</latitude>
+					<altitude>181.1117175787018</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30.00091392984654</gx:fovy>
+					<range>1826.946270993795</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								17.77518802643226,50.63136775054,0 17.77546590454399,50.6307453622071,0 17.7855695829085,50.63257924541649,0 17.78529814460869,50.63319313111199,0 17.77518802643226,50.63136775054,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="285A5F483F643C4AD9928">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPPG G1643/26</name>
+			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
+			<Placemark id="2992BDBB85943C4AD9928">
+				<name>TWY C CLSD DUE TO WIP</name>
+				<LookAt>
+					<longitude>16.24160191175029</longitude>
+					<latitude>52.23593053431157</latitude>
+					<altitude>91.64906393744491</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30.00091392984654</gx:fovy>
+					<range>547.2087044173531</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								16.24103035408103,52.23523137660713,0 16.24146008606976,52.23515551256745,0 16.24219791519994,52.23670524597178,0 16.24178410900921,52.23677762390699,0 16.24103035408103,52.23523137660713,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+			<Placemark id="2A4D6D8002243C4AD9928">
+				<name>TWY B CLSD DUE TO WIP</name>
+				<LookAt>
+					<longitude>16.24948767232846</longitude>
+					<latitude>52.23408569782083</latitude>
+					<altitude>99.34762375049094</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30.00091392984654</gx:fovy>
+					<range>895.5713140137959</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								16.24982581341077,52.2336762447427,0 16.25041993272178,52.23357130682236,0 16.25121500480155,52.23510946428784,0 16.250631419641,52.23521317040741,0 16.24982581341077,52.2336762447427,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="2B7EDA7D58843C4AD9928">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPKA G1711/26</name>
+			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
+			<Placemark id="2CB378B19A243C4AD9928">
+				<name>RWY 11L/29R CLSD</name>
+				<LookAt>
+					<longitude>20.72698460390949</longitude>
+					<latitude>50.899971567151</latitude>
+					<altitude>298.4434884795496</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>34.99999766695974</gx:fovy>
+					<range>2111.822330145515</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								20.72689672334722,50.90052241226665,0 20.72591766990481,50.89882909792549,0 20.73795866114453,50.89604081486377,0 20.73897766526006,50.89775655889394,0 20.72689672334722,50.90052241226665,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="2D65EDAF06C43C4AD9928">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPGL G1735/26</name>
+			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
+			<Placemark id="2ECADF8C81A43C4AD9928">
+				<name>WY 08L/26R AND RWY 10/28 CLSD</name>
+				<LookAt>
+					<longitude>18.67365905429778</longitude>
+					<latitude>50.26915027810853</latitude>
+					<altitude>253.5937094053615</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>34.99999766695974</gx:fovy>
+					<range>1470.562126034929</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_0F7845182F43C4AD8E24</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								18.66755140813666,50.26934566569782,0 18.66760500595039,50.26829672339855,0 18.67748316747526,50.2685847417231,0 18.67741365879977,50.26960740072121,0 18.67759033655973,50.2701395624225,0 18.66815887223386,50.27128035305406,0 18.66786376790098,50.27037160202678,0 18.67477676586131,50.26954036025597,0 18.66755140813666,50.26934566569782,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
 		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
 	</Folder>
 </Document>
