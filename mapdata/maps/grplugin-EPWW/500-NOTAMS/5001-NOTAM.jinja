@@ -122,12 +122,12 @@ AIRPORT:EPWA,EPWW
 FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
-ACTIVE:261216:261218:0:0847:2359
-{% for name, geom in data.notams_kml['EPWA A3724/26'].items() %}
+ACTIVE:261218:261222:0:1828:2359
+{% for name, geom in data.notams_kml['EPWA A3771/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
-MAP:TWY A3 FOLLOW ME ONLY
+MAP:TWY A3 CLSD
 AIRPORT:EPWR,EPWW
 FOLDER:NOTAMS
 COLOR:closure
