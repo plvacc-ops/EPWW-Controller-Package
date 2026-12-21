@@ -28,8 +28,24 @@ PROFILE:EPKK_DEL:20:2
 ATIS2:Krakow Delivery | PDC/DCL [EPKK]
 ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
 ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKK_T_DEL:20:2
+ATIS2:Krakow Delivery  | TRAINING SESSION - Trainee | PDC/DCL [EPKK]
+ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKK_X_DEL:20:2
+ATIS2:Krakow Delivery  | TRAINING SESSION - Mentor | PDC/DCL [EPKK]
+ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
 PROFILE:EPKK_GND:20:3
 ATIS2:Krakow Ground | PDC/DCL [EPKK]
+ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKK_T_GND:20:3
+ATIS2:Krakow Ground | TRAINING SESSION - Trainee | PDC/DCL [EPKK]
+ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
+ATIS4:Check airports coverage and submit your feedback on plvacc.pl
+PROFILE:EPKK_X_GND:20:3
+ATIS2:Krakow Ground | TRAINING SESSION - Mentor | PDC/DCL [EPKK]
 ATIS3:Submit OBT and check slot at vats.im/VDGS | Briefing and charts on vats.im/epkk
 ATIS4:Check airports coverage and submit your feedback on plvacc.pl
 PROFILE:EPKK_TWR:50:4
