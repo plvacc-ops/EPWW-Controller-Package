@@ -150,8 +150,8 @@ Label=GND:UNC:3:RMK,0,0
 /-----Ground Mode Other Tag-----
 Label=GND:OTH:0:ALRT,0,0
 Label=GND:OTH:1:CALLSIGN,0,0:COMM,0,0,1:ATYP,0,2:WTC,0,0,0
-Label=GND:UNC:2:TSSR,0,1,1:GS,0,1,03
-Label=GND:UNC:3:RMK,0,0
+Label=GND:OTH:2:TSSR,0,1,1:GS,0,1,03
+Label=GND:OTH:3:RMK,0,0
 
 /-----Tower Mode Departure Tag-----
 Label=APP:DEP:0:SI,0,0,0:ASSR_E,0,1,1:ALRT,0,1
