@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1kXDDA2Y6CBoWfaVCmkUc3VgroQuL8zqD">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>EPMY</name>
+	<gx:CascadingStyle kml:id="__managed_style_03310A32FF43630FA2C7_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03310A32FF43630FA2C7_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_03310A32FF43630FA2C7">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03310A32FF43630FA2C7_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03310A32FF43630FA2C7_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0A9C54343243630FA2C6_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A9C54343243630FA2C6_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0A9C54343243630FA2C6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="07BF2D0EBF4363154ABE">
+		<name>EPMY</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+		<Folder id="19135348F44363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>Base</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="29C27ED1F54363154ABE">
+				<name>Base</name>
+				<LookAt>
+					<longitude>15.02711365298675</longitude>
+					<latitude>52.94431264128728</latitude>
+					<altitude>66.08413435826603</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>469.0995456021484</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.02644419117388,52.94494440389738,0 15.02720297944082,52.94403110851522,0 15.02799203130227,52.94309331285797,0 15.02958688514262,52.94125739125666,0 15.03041217924504,52.94029653220215,0 15.0312033732595,52.93938681828847,0 15.03282399929575,52.93751920261448,0 15.03315553208014,52.93762632825357,0 15.02792449791914,52.9437404368631,0 15.02789724090336,52.94387850867719,0 15.02798070235986,52.94404563069742,0 15.02810395557492,52.944318449001,0 15.02816249537367,52.94444820419336,0 15.02801771283063,52.94475067375132,0 15.02730799886176,52.94461090082105,0 15.0269792830384,52.94504691838549,0 15.02644419117388,52.94494440389738,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="335EEA06404363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>RWY Grass</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="4760975BA04363154ABE">
+				<name>RWY 15/33</name>
+				<LookAt>
+					<longitude>15.02769201123684</longitude>
+					<latitude>52.94303029740453</latitude>
+					<altitude>66.44069167586945</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>1168.751492976589</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.03284131616059,52.93754096432786,0 15.03311936765229,52.93762975737214,0 15.03302175288464,52.93774458204111,0 15.02751640806727,52.94412693723115,0 15.02683363087003,52.94494912991171,0 15.02654897497534,52.94486586386752,0 15.02727797486153,52.9439881172077,0 15.03284131616059,52.93754096432786,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="5E16A60D214363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>TWY</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="651A3052664363154ABE">
+				<name>TWY 1</name>
+				<LookAt>
+					<longitude>15.02745831118023</longitude>
+					<latitude>52.94436278001022</latitude>
+					<altitude>66.39884099916553</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>39.91199123791831</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.02731844699941,52.94436516549985,0 15.0273478018012,52.94432849418012,0 15.02777272941196,52.9444170224318,0 15.02775530300213,52.94445003907611,0 15.02768573947013,52.9444364573805,0 15.02766477761458,52.94447438158775,0 15.02760994421346,52.94446323455332,0 15.02763036351533,52.94442575883936,0 15.02731844699941,52.94436516549985,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+			<Placemark id="71BB7708764363154ABE">
+				<name>TWY 2</name>
+				<LookAt>
+					<longitude>15.02764929155223</longitude>
+					<latitude>52.94423034082857</latitude>
+					<altitude>66.71639755253297</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>25.12522462277047</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.02743922151984,52.94421857651351,0 15.02746578950899,52.94418633384905,0 15.02785242754396,52.94426593441916,0 15.02783512200184,52.94429830849864,0 15.02743922151984,52.94421857651351,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="84794B74D04363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>Buildings</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="966205FDEB4363154ABE">
+				<name>Hangar 1</name>
+				<LookAt>
+					<longitude>15.0276553770667</longitude>
+					<latitude>52.94453154244984</latitude>
+					<altitude>66.66022061832633</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>43.05891240779147</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.02742902316226,52.94455274469865,0 15.02748763072856,52.94443760334846,0 15.02775467421672,52.94449240904456,0 15.02769447523272,52.94460556913072,0 15.02742902316226,52.94455274469865,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+			<Placemark id="A8961DF8F54363154ABE">
+				<name>Hangar 2</name>
+				<LookAt>
+					<longitude>15.02786578206854</longitude>
+					<latitude>52.94444537421933</latitude>
+					<altitude>66.8530913053327</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>78.59517569057972</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								15.02787793660586,52.94421579964131,0 15.02805281882461,52.94424982944849,0 15.02790712694462,52.94452280271025,0 15.02773394061587,52.94448853441484,0 15.02787793660586,52.94421579964131,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="B0B4CBD68F4363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>TaxiwayLabels</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="C43659EC404363154ABE">
+				<name>15</name>
+				<LookAt>
+					<longitude>15.02673801494611</longitude>
+					<latitude>52.94489903717054</latitude>
+					<altitude>65.90579778871016</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>29.72087033222579</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Point>
+					<coordinates>15.02669304864831,52.94490623176124,65.90580470351154</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark id="DE1F4BD1ED4363154ABE">
+				<name>33</name>
+				<LookAt>
+					<longitude>15.03296824077585</longitude>
+					<latitude>52.93759743168706</latitude>
+					<altitude>66.73036669477933</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>25.00984073875771</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Point>
+					<coordinates>15.0329790508059,52.9375854871999,66.70446627071978</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+		<Folder id="E8483B111E4363154ABE">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>BuildingLabels</name>
+			<open>1</open>
+			<styleUrl>#__managed_style_0A9C54343243630FA2C6</styleUrl>
+			<Placemark id="F160245BF44363154ABE">
+				<name>HANGARS</name>
+				<LookAt>
+					<longitude>15.02759810032893</longitude>
+					<latitude>52.94431865470789</latitude>
+					<altitude>66.65012294859589</altitude>
+					<heading>0</heading>
+					<tilt>0</tilt>
+					<gx:fovy>35</gx:fovy>
+					<range>166.2684376103971</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_03310A32FF43630FA2C7</styleUrl>
+				<Point>
+					<coordinates>15.02785545799105,52.94444220223971,66.83625579118426</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+	</Folder>
+</Document>
+</kml>

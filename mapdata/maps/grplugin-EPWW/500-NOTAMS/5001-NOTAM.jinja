@@ -22,34 +22,12 @@ ACTIVE:260709:270120:0:0000:2359
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
-MAP:TWY D CLSD
-AIRPORT:EPBY,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:TWYCLOSED:REGION
-FONTSIZE:=:15
-ACTIVE:261110:261118:0:0415:1500
-{% for name, geom in data.notams_kml['EPBY E4107/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
-MAP:X OF TWY D AND TWY E3 CLSD
-AIRPORT:EPBY,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:TWYCLOSED:REGION
-FONTSIZE:=:15
-ACTIVE:261110:261118:0:0415:1500
-{% for name, geom in data.notams_kml['EPBY E4167/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
 MAP:TWY H CLSD
 AIRPORT:EPKK,EPWW
 FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
-ACTIVE:260826:261126:123456:1615:0440
+ACTIVE:261126:270226:123456:1515:0540
 {% for name, geom in data.notams_kml['EPKK A3510/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
@@ -74,15 +52,24 @@ ACTIVE:261204:270304:0:0848:2359
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
+MAP:TWY M1 CLSD
+AIRPORT:EPRA,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261130:261231:0:1119:2359
+{% for name, geom in data.notams_kml['EPRA H3639/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+
 MAP:TWY R5 CLSD
 AIRPORT:EPRZ,EPWW
 FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
 FONTSIZE:=:15
-ACTIVE:261029:261206:1234567:0545:0715
-ACTIVE:261029:261206:1234567:1845:2015
-{% for name, geom in data.notams_kml['EPRZ E4023/26'].items() %}
+ACTIVE:261209:270309:1234567:1900:2100
+{% for name, geom in data.notams_kml['EPRZ E4520/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
@@ -117,16 +104,6 @@ ACTIVE:260611:280630:0:0000:2359
     {{- geom | to_line(name) }}
 {% endfor %}
 
-MAP:TWY ZB1, ZO1, Z1 CLSD
-AIRPORT:EPWA,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:TWYCLOSED:REGION
-ACTIVE:261218:261222:0:1828:2359
-{% for name, geom in data.notams_kml['EPWA A3771/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
 MAP:TWY A3 CLSD
 AIRPORT:EPWR,EPWW
 FOLDER:NOTAMS
@@ -145,7 +122,7 @@ COLOR:closure
 COORDTYPE:TWYCLOSED:REGION
 BLOCKS:EPWR:211,211'
 ACTIVE:261013:261213:0:1731:2259
-{% for name, geom in data.notams_kml['EPWR H3166/26'].items() %}
+{% for name, geom in data.notams_kml['EPWR H3774/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
@@ -160,36 +137,14 @@ ACTIVE:261001:261231:0:0000:2359
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
-{# NOTAM EPRJ G1587/26 #}
-MAP:UNPAVED RWY 08L/26R CLSD
-AIRPORT:EPRJ,EPWW
+{# NOTAM EPGL G1735/26 #}
+MAP:RWY 08L/26R AND RWY 10/28 CLSD
+AIRPORT:EPGL,EPWW
 FOLDER:NOTAMS
 COLOR:closure
 COORDTYPE:RWYCLOSED:REGION
-ACTIVE:261105:270203:0:1200:1100
-{% for name, geom in data.notams_kml['EPRJ G1587/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
-{# NOTAM EPOP G1621/26 #}
-MAP:RWY 07/25 (GRASS) CLSD
-AIRPORT:EPOP,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:RWYCLOSED:REGION
-ACTIVE:261119:261231:0:0803:2359
-{% for name, geom in data.notams_kml['EPOP G1621/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
-{# NOTAM EPPG G1643/26 #}
-MAP:TWY B AND TWY C CLSD
-AIRPORT:EPPG,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:RWYCLOSED:REGION
-ACTIVE:261128:261223:0:0800:2000
-{% for name, geom in data.notams_kml['EPPG G1643/26'].items() %}
+ACTIVE:261219:270131:0:0000:2359
+{% for name, geom in data.notams_kml['EPGL G1735/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
@@ -201,17 +156,6 @@ COLOR:closure
 COORDTYPE:RWYCLOSED:REGION
 ACTIVE:261214:270228:0:1038:2359
 {% for name, geom in data.notams_kml['EPKA G1711/26'].items() %}
-    {{- geom | to_poly(name, 'closure') }}
-{% endfor %}
-
-{# NOTAM EPGL G1735/26 #}
-MAP:RWY 08L/26R AND RWY 10/28 CLSD
-AIRPORT:EPGL,EPWW
-FOLDER:NOTAMS
-COLOR:closure
-COORDTYPE:RWYCLOSED:REGION
-ACTIVE:261219:270131:0:0000:2359
-{% for name, geom in data.notams_kml['EPGL G1735/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
 
@@ -252,3 +196,36 @@ COLOR:labels-twy
     {{- geom | to_text(name.split('#')[0]) }}
 {% endfor %}
 {% endif %}
+
+{# NOTAM EPOP G1621/26 #}
+MAP:RWY 07/25 (GRASS) CLSD
+AIRPORT:EPOP,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:RWYCLOSED:REGION
+ACTIVE:261119:261231:0:0803:2359
+{% for name, geom in data.notams_kml['EPOP G1621/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+
+{# NOTAM EPPG G1643/26 #}
+MAP:TWY B AND TWY C CLSD
+AIRPORT:EPPG,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:RWYCLOSED:REGION
+ACTIVE:261128:261223:0:0800:2000
+{% for name, geom in data.notams_kml['EPPG G1643/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+
+{# NOTAM EPRJ G1587/26 #}
+MAP:UNPAVED RWY 08L/26R CLSD
+AIRPORT:EPRJ,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:RWYCLOSED:REGION
+ACTIVE:261105:270203:0:1200:1100
+{% for name, geom in data.notams_kml['EPRJ G1587/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}

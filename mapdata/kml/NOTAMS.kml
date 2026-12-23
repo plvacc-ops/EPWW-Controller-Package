@@ -5,7 +5,17 @@
 	<StyleMap id="m_ylw-pushpin">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin</styleUrl>
+			<styleUrl>#s_ylw-pushpin05</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="m_ylw-pushpin2">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin0</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -15,17 +25,17 @@
 	<StyleMap id="m_ylw-pushpin0">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin00</styleUrl>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#s_ylw-pushpin_hl0</styleUrl>
+			<styleUrl>#s_ylw-pushpin_hl3</styleUrl>
 		</Pair>
 	</StyleMap>
 	<StyleMap id="m_ylw-pushpin1">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin0</styleUrl>
+			<styleUrl>#s_ylw-pushpin1</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -65,7 +75,7 @@
 	<StyleMap id="m_ylw-pushpin40">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#s_ylw-pushpin05</styleUrl>
+			<styleUrl>#s_ylw-pushpin050</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -89,13 +99,13 @@
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#sh_ylw-pushpin0</styleUrl>
+			<styleUrl>#sh_ylw-pushpin00</styleUrl>
 		</Pair>
 	</StyleMap>
 	<StyleMap id="msn_ylw-pushpin2">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#sn_ylw-pushpin2</styleUrl>
+			<styleUrl>#sn_ylw-pushpin23</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
@@ -125,28 +135,8 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
-		<LineStyle>
-			<color>ff0000ff</color>
-			<width>2</width>
-		</LineStyle>
 		<PolyStyle>
-			<color>33ffffff</color>
-		</PolyStyle>
-	</Style>
-	<Style id="s_ylw-pushpin00">
-		<IconStyle>
-			<scale>1.1</scale>
-			<Icon>
-				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
-			</Icon>
-			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
-		</IconStyle>
-		<LineStyle>
-			<color>ff0000ff</color>
-			<width>2</width>
-		</LineStyle>
-		<PolyStyle>
-			<color>40ffffff</color>
+			<color>330000ff</color>
 		</PolyStyle>
 	</Style>
 	<Style id="s_ylw-pushpin000">
@@ -181,6 +171,38 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>40ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin050">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<PolyStyle>
+			<color>33ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin1">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
 		<PolyStyle>
 			<color>33ffffff</color>
 		</PolyStyle>
@@ -205,11 +227,8 @@
 			</Icon>
 			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
 		</IconStyle>
-		<LineStyle>
-			<color>ff0000ff</color>
-		</LineStyle>
 		<PolyStyle>
-			<color>33ffffff</color>
+			<color>330000ff</color>
 		</PolyStyle>
 	</Style>
 	<Style id="s_ylw-pushpin_hl0">
@@ -276,6 +295,21 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
+	<Style id="s_ylw-pushpin_hl3">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+		</LineStyle>
+		<PolyStyle>
+			<color>33ffffff</color>
+		</PolyStyle>
+	</Style>
 	<Style id="s_ylw-pushpin_hl41">
 		<IconStyle>
 			<scale>1.3</scale>
@@ -308,7 +342,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="sh_ylw-pushpin0">
+	<Style id="sh_ylw-pushpin00">
 		<IconStyle>
 			<scale>1.3</scale>
 			<Icon>
@@ -366,7 +400,7 @@
 			<color>33ffffff</color>
 		</PolyStyle>
 	</Style>
-	<Style id="sn_ylw-pushpin2">
+	<Style id="sn_ylw-pushpin23">
 		<IconStyle>
 			<scale>1.1</scale>
 			<Icon>
@@ -522,7 +556,7 @@
 			<name>EPMO H3666/26</name>
 			<Placemark>
 				<name>TWY D</name>
-				<styleUrl>#m_ylw-pushpin0</styleUrl>
+				<styleUrl>#m_ylw-pushpin</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -553,7 +587,24 @@
 			</Placemark>
 		</Folder>
 		<Folder>
-			<name>EPRZ E4023/26</name>
+			<name>EPRA H3663/26</name>
+			<Placemark>
+				<name>STND 8-11 CLSD</name>
+				<styleUrl>#m_ylw-pushpin2</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								21.20137089564712,51.39239175193082,0 21.2019758210383,51.39096319385038,0 21.20237538983958,51.39084908877392,0 21.20293997149579,51.39093606839893,0 21.2022564753812,51.39253231291523,0 21.20137089564712,51.39239175193082,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder>
+			<name>EPRZ E4520/26</name>
 			<Placemark>
 				<name>TWY R5 CLSD</name>
 				<styleUrl>#m_ylw-pushpin300</styleUrl>
@@ -620,7 +671,7 @@
 			<name>EPWA A3771/26</name>
 			<Placemark>
 				<name>Z CLSD</name>
-				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<styleUrl>#m_ylw-pushpin0</styleUrl>
 				<Polygon>
 					<tessellate>1</tessellate>
 					<outerBoundaryIs>
@@ -682,7 +733,9 @@
 			</Placemark>
 		</Folder>
 		<Folder>
-			<name>EPWR H3166/26</name>
+			<name>EPWR H3774/26
+</name>
+			<open>1</open>
 			<Placemark>
 				<name>STND 211 CLSD</name>
 				<styleUrl>#msn_ylw-pushpin</styleUrl>
@@ -699,7 +752,6 @@
 			</Placemark>
 		</Folder>
 		<Folder id="24E0EB5B7B743C4AD9928">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPRJ G1587/26</name>
 			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
 			<Placemark id="25F18D00C9643C4AD9928">
@@ -727,7 +779,6 @@
 			</Placemark>
 		</Folder>
 		<Folder id="26021CD2CFE43C4AD9928">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPOP G1621/26</name>
 			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
 			<Placemark id="272D412B8AA43C4AD9928">
@@ -755,7 +806,6 @@
 			</Placemark>
 		</Folder>
 		<Folder id="285A5F483F643C4AD9928">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPPG G1643/26</name>
 			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
 			<Placemark id="2992BDBB85943C4AD9928">
@@ -806,7 +856,6 @@
 			</Placemark>
 		</Folder>
 		<Folder id="2B7EDA7D58843C4AD9928">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPKA G1711/26</name>
 			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
 			<Placemark id="2CB378B19A243C4AD9928">
@@ -834,7 +883,6 @@
 			</Placemark>
 		</Folder>
 		<Folder id="2D65EDAF06C43C4AD9928">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPGL G1735/26</name>
 			<styleUrl>#__managed_style_141AEEAAC143C4AD8E24</styleUrl>
 			<Placemark id="2ECADF8C81A43C4AD9928">
@@ -863,11 +911,9 @@
 		</Folder>
 
 		<Folder id="2F8FBB201B643C4F15CF4">
-			<ex:extension>base64;GgA</ex:extension>
 			<name>EPKP G1700/26</name>
 			<styleUrl>#__managed_style_0A105F707243C4F1527E</styleUrl>
 			<Folder id="30A0CE1543343C4F15CF4">
-				<ex:extension>base64;GgA</ex:extension>
 				<name>TWY</name>
 				<styleUrl>#__managed_style_0A105F707243C4F1527E</styleUrl>
 				<Placemark id="3138B19194743C4F15CF4">
@@ -895,7 +941,6 @@
 				</Placemark>
 			</Folder>
 			<Folder id="32B9A5A6FC643C4F15CF4">
-				<ex:extension>base64;GgA</ex:extension>
 				<name>TaxiwayLabels</name>
 				<styleUrl>#__managed_style_0A105F707243C4F1527E</styleUrl>
 				<Placemark id="3355B98556943C4F15CF4">
@@ -934,7 +979,6 @@
 				</Placemark>
 			</Folder>
 			<Folder id="352B2B9B0A143C4F15CF4">
-				<ex:extension>base64;GgA</ex:extension>
 				<name>CLSD</name>
 				<styleUrl>#__managed_style_0A105F707243C4F1527E</styleUrl>
 				<Placemark id="36515C574AC43C4F15CF4">

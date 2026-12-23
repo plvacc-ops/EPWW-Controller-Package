@@ -179,26 +179,26 @@ Label=APP:OTH:3:CFL,0,0,13:RMK,0,1
 /-----Ground Mode Departure Tag-----
 Label=GND:DEP:0:ASSR_E,0,0,1:ALRT,0,1
 Label=GND:DEP:1:CALLSIGN,0,0:COMM,0,0,1:ATYP,0,2:WTC,0,0,0
-Label=GND:DEP:2:TSSR,0,1,1:DRWY,0,1,1:RMK,0,1
-Label=GND:DEP:3:
+Label=GND:DEP:2:TSSR,0,1,1:GS,0,1,03
+Label=GND:DEP:3:DRWY,0,1,1:RMK,0,1
 
 /-----Ground Mode Arrival Tag-----
 Label=GND:ARR:0:ASSR_E,0,0,1:ALRT,0,1
 Label=GND:ARR:1:CALLSIGN,0,0:COMM,0,0,1:ATYP,0,2:WTC,0,0,0
-Label=GND:ARR:2:TSSR,0,1,1:STAND,0,1:RMK,0,1
-Label=GND:ARR:3:
+Label=GND:ARR:2:TSSR,0,1,1:GS,0,1,03
+Label=GND:ARR:3:STAND,0,1:RMK,0,1
 
 /-----Ground Mode Uncorrelated Tag-----
 Label=GND:UNC:0:ALRT,0,0
 Label=GND:UNC:1:CALLSIGN,0,0:COMM,0,0,1:FLTID,0,1
-Label=GND:UNC:2:TSSR,0,1,1:RMK,0,0
-Label=GND:UNC:3:
+Label=GND:UNC:2:TSSR,0,1,1:GS,0,1,03
+Label=GND:UNC:3:RMK,0,0
 
 /-----Ground Mode Other Tag-----
 Label=GND:OTH:0:ALRT,0,0
 Label=GND:OTH:1:CALLSIGN,0,0:COMM,0,0,1:ATYP,0,2:WTC,0,0,0
-Label=GND:OTH:2:TSSR,0,1,1:RMK,0,1
-Label=GND:OTH:3:
+Label=GND:OTH:2:TSSR,0,1,1:GS,0,1,03
+Label=GND:OTH:3:RMK,0,0
 
 /-----Tower Mode Departure Tag-----
 Label=APP:DEP:0:SI,0,0,0:ASSR_E,0,1,1:ALRT,0,1
@@ -260,8 +260,8 @@ System_CMAC_HighSpeed_Info=40
 System_CMAC_HighSpeed=55
 System_CMAC_NoTakeOffClr_Speed=40
 System_CMAC_NoTaxiClr_Speed_Info=10
-System_CMAC_NoContact_Distance_Info=4.0
-System_CMAC_NoContact_Time_Info=120
+System_CMAC_NoContact_Distance_Info=2.5
+System_CMAC_NoContact_Time_Info=150
 
 System_RMCA_RWY_Closure=50
 System_RMCA_RWY_Closure_Info=20
