@@ -35,6 +35,11 @@ type = "kml"
 source = "kml/EPCD.kml"
 root = "EPCD"
 
+[data.epde_kml]
+type = "kml"
+source = "kml/EPDE.kml"
+root = "EPDE"
+
 [data.epel_kml]
 type = "kml"
 source = "kml/EPEL.kml"

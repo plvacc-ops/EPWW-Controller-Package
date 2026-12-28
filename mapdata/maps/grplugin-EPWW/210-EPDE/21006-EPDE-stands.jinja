@@ -1,0 +1,10 @@
+MAP:Stands
+AIRPORT:EPDE,EPWW
+FOLDER:Airport Layout
+ACTIVE:1
+COLOR:standline
+STYLE:solid
+
+{% for name, geom in data.epde_kml['Stands'].items() %}
+    {{- geom | to_line(name) }}
+{% endfor %}
