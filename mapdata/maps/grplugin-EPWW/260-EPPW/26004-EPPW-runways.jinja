@@ -1,0 +1,8 @@
+MAP:Runway
+AIRPORT:EPPW,EPWW
+FOLDER:Airport Layout
+ACTIVE:1
+
+{% for name, geom in data.eppw_kml['RWY'].items() %}
+    {{- geom | to_poly(name, 'runway') }}
+{% endfor %}

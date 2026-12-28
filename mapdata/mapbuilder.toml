@@ -275,6 +275,11 @@ type = "kml"
 source = "kml/EPPT.kml"
 root = "EPPT"
 
+[data.eppw_kml]
+type = "kml"
+source = "kml/EPPW.kml"
+root = "EPPW"
+
 [data.eppz_kml]
 type = "kml"
 source = "kml/EPPZ.kml"
