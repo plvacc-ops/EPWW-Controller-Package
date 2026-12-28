@@ -140,6 +140,11 @@ type = "kml"
 source = "kml/EPKR.kml"
 root = "EPKR"
 
+[data.epks_kml]
+type = "kml"
+source = "kml/EPKS.kml"
+root = "EPKS"
+
 [data.epkt_kml]
 type = "kml"
 source = "kml/EPKT.kml"
