@@ -1006,6 +1006,62 @@
 				</Placemark>
 			</Folder>
 		</Folder>
+		<Folder id="0C94ED08E043F3BBE873">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPMO H3849/26</name>
+			<styleUrl>#__managed_style_2924A74D6443F3B5B43C</styleUrl>
+			<Placemark id="15A54C9C5143F3BBE873">
+				<name>TWY A2 ABEAM ACFT STANDS 18L ON APN 1 CLSD</name>
+				<LookAt>
+					<longitude>20.65533552321709</longitude>
+					<latitude>52.44831323790991</latitude>
+					<altitude>98.41766852961877</altitude>
+					<heading>359.9998056843166</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30</gx:fovy>
+					<range>283.6012680093336</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_14180BDFAE43F3BB7C61</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								20.65558665154379,52.44835354409162,0 20.65570482390624,52.44796153885544,0 20.65595604880097,52.44798556166671,0 20.65585319287965,52.44837867962833,0 20.65558665154379,52.44835354409162,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Folder id="2445A0137243F3BBE873">
+			<ex:extension>base64;GgA</ex:extension>
+			<name>EPWR H3829/26</name>
+			<styleUrl>#__managed_style_2924A74D6443F3B5B43C</styleUrl>
+			<Placemark id="33774460F843F3BBE873">
+				<name>ACFT STAND NR 51 CLSD</name>
+				<LookAt>
+					<longitude>16.90088764774693</longitude>
+					<latitude>51.10085588674662</latitude>
+					<altitude>121.8799170515667</altitude>
+					<heading>359.9998259898392</heading>
+					<tilt>0</tilt>
+					<gx:fovy>30</gx:fovy>
+					<range>557.7986886304279</range>
+					<altitudeMode>absolute</altitudeMode>
+				</LookAt>
+				<styleUrl>#__managed_style_15A3288C4643F3B5B43C</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								16.90053102633007,51.1012204298662,0 16.90004332061893,51.10056628517044,0 16.90092296803822,51.1002954692832,0 16.90143193428483,51.10094252938456,0 16.90053102633007,51.1012204298662,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
 		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
 	</Folder>
 </Document>

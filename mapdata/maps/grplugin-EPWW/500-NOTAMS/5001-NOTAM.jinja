@@ -229,3 +229,25 @@ ACTIVE:261105:270203:0:1200:1100
 {% for name, geom in data.notams_kml['EPRJ G1587/26'].items() %}
     {{- geom | to_poly(name, 'closure') }}
 {% endfor %}
+
+{# NOTAM EPWR H3829/26 #}
+MAP:ACFT STAND NR 51 CLSD
+AIRPORT:EPWR,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261223:270323:0:1643:2359
+{% for name, geom in data.notams_kml['EPWR H3829/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
+
+{# NOTAM EPMO H3849/26 #}
+MAP:TWY A2 ABEAM ACFT STANDS 18L ON APN 1 CLSD
+AIRPORT:EPMO,EPWW
+FOLDER:NOTAMS
+COLOR:closure
+COORDTYPE:TWYCLOSED:REGION
+ACTIVE:261227:270107:0:1446:1800
+{% for name, geom in data.notams_kml['EPMO H3849/26'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
