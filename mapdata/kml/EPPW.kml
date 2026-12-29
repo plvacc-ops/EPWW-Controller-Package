@@ -3805,6 +3805,22 @@
 					</coordinates>
           </LineString>
         </Placemark>
+        <Placemark id="73E6B15D0FD43F83FC4C4">
+          <name>Taxilanes 0</name>
+          <styleUrl>#__managed_style_558906E0C643F83FC53C</styleUrl>
+          <ExtendedData>
+            <SchemaData schemaUrl="#__managed_schema">
+              <SimpleData name="1AE73912D79E43A5CBFAF4">MultiLine</SimpleData>
+              <SimpleData name="COL6002F79C82BFFCDD">-16</SimpleData>
+              <SimpleData name="COL6002F79C8291DE87">0.8</SimpleData>
+            </SchemaData>
+          </ExtendedData>
+          <LineString>
+            <coordinates>
+              17.8672123386871,52.37944983716595,0 17.8672414778842,52.37949261785827,0 17.86728850861817,52.37953799643446,0 17.86734464207485,52.37957596622772,0 17.86742656657919,52.3796157881709,0 17.86751304244488,52.37964449699138,0 17.86760558679238,52.37966024053017,0 17.86768751129672,52.37966579707194,0 17.86776033307835,52.37966394489143,0 17.86781343969758,52.37965747797261,0 
+            </coordinates>
+          </LineString>
+			  </Placemark>
       </Folder>
       <Folder id="609D4FA80C000074">
         <ns1:extension>base64;GgA</ns1:extension>
