@@ -170,6 +170,11 @@ type = "kml"
 source = "kml/EPLI.kml"
 root = "EPLI"
 
+[data.eplk_kml]
+type = "kml"
+source = "kml/EPLK.kml"
+root = "EPLK"
+
 [data.epll_kml]
 type = "kml"
 source = "kml/EPLL.kml"
