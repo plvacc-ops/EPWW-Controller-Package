@@ -205,6 +205,11 @@ type = "kml"
 source = "kml/EPML.kml"
 root = "EPML"
 
+[data.epmm_kml]
+type = "kml"
+source = "kml/EPMM.kml"
+root = "EPMM"
+
 [data.epmo_kml]
 type = "kml"
 source = "kml/EPMO.kml"
