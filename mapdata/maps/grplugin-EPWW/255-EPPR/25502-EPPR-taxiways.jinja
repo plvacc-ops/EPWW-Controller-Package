@@ -1,0 +1,8 @@
+MAP:Taxiways
+AIRPORT:EPPR,EPWW
+FOLDER:Airport Layout
+ACTIVE:1
+
+{% for name, geom in data.eppr_kml['TWY'].items() %}
+    {{- geom | to_poly(name, 'taxiway') }}
+{% endfor %}

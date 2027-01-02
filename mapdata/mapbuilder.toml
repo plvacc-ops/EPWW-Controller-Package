@@ -295,6 +295,11 @@ type = "kml"
 source = "kml/EPPO.kml"
 root = "EPPO"
 
+[data.eppr_kml]
+type = "kml"
+source = "kml/EPPR.kml"
+root = "EPPR"
+
 [data.eppt_kml]
 type = "kml"
 source = "kml/EPPT.kml"
